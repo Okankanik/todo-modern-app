@@ -1,0 +1,6 @@
+
+/* Global styles (Bootstrap imported in main.jsx) */
+html, body, #root {
+	height: 100%;
+}
+

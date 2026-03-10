@@ -1,0 +1,16 @@
+export const kategoriler = [
+  "Kadın Giyim",
+  "Erkek Giyim",
+  "Çocuk & Bebek",
+  "Ayakkabı & Çanta",
+  "Elektronik",
+  "Ev & Yaşam",
+  "Kozmetik & Kişisel Bakım",
+  "Spor & Outdoor",
+  "Saat & Aksesuar",
+  "Takı & Mücevher",
+  "Anne & Bebek Ürünleri",
+  "Kitap & Kırtasiye",
+  "Market & Gıda",
+  "Oyun & Hobi",
+];
